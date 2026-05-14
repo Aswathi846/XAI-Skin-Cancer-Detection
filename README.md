@@ -1,4 +1,4 @@
-<img width="1857" height="865" alt="image" src="https://github.com/user-attachments/assets/92de688a-93e1-481f-9c72-71115d5fb99e" />
+<img width="1833" height="868" alt="image" src="https://github.com/user-attachments/assets/be481cbd-e9be-44ec-9fca-fa8fbefdd012" />
 
 # 🩺 Hybrid Skin Cancer Diagnostic System (XAI-Enabled)
 
