@@ -92,17 +92,6 @@ docker run -p 8000:8000 skin-cancer-ai
 
 ---
 
-## 👨‍💻 Author
-
-**Your Name**
-
-* LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-* Portfolio: [yourwebsite.com](https://www.google.com/search?q=https://yourwebsite.com)
-
-```
-
----
-
 ### 💡 Pro-Tips for your GitHub:
 
 1.  **Screenshots:** Take a screenshot of your **Streamlit UI** and a screenshot of the **Clinical Report** (the side-by-side view). Upload them to your repo and add them to the README under a `## 📸 Screenshots` section. This makes your work "pop" instantly.
