@@ -89,15 +89,3 @@ docker build -t skin-cancer-ai .
 docker run -p 8000:8000 skin-cancer-ai
 
 ```
-
----
-
-### 💡 Pro-Tips for your GitHub:
-
-1.  **Screenshots:** Take a screenshot of your **Streamlit UI** and a screenshot of the **Clinical Report** (the side-by-side view). Upload them to your repo and add them to the README under a `## 📸 Screenshots` section. This makes your work "pop" instantly.
-2.  **Model Files:** Since `.pth` and `.json` model files can be large, ensure you mention in the README if the user needs to download them separately (or use Git LFS).
-3.  **The "Why":** UK hiring managers love the "Why." You already explained it in your README under "How it Works"—emphasizing that you built it for "clinical safety and transparency" is what gets you interviews for AI Engineering roles.
-
-**Ready to push this to GitHub, or should we tackle the Dockerfile first?**
-
-```
