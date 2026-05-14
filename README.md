@@ -88,10 +88,11 @@ The entire stack is containerized for consistent deployment:
 ```bash
 docker build -t skin-cancer-ai .
 docker run -p 8000:8000 skin-cancer-ai
-
 ```
-### Output
+---
 
-<img width="963" height="480" alt="image" src="https://github.com/user-attachments/assets/d8bafc10-cb0f-4642-9925-43eb9819e3e0" />
+## 📤 Output
 
-<img width="837" height="576" alt="image" src="https://github.com/user-attachments/assets/1ce81eec-cd7c-478b-a8cf-7472a65818eb" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d8bafc10-cb0f-4642-9925-43eb9819e3e0" />
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1ce81eec-cd7c-478b-a8cf-7472a65818eb" />
