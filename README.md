@@ -7,16 +7,26 @@ sdk: docker
 app_port: 7860
 pinned: false
 ---
+# 🩺 Hybrid Skin Cancer Diagnostic System (XAI-Enabled)
+
+An end-to-end clinical decision support system for skin cancer classification. This project implements a **Hybrid AI Architecture** combining the spatial feature extraction of **ResNet50** with the tabular classification power of **XGBoost**, backed by **Explainable AI (XAI)** for clinical transparency.
+
+---
+
+## 🚀 Live Demo
+
+Check out the interactive dashboard live on Hugging Face Spaces: 👉https://huggingface.co/spaces/Aswathi007/XAI-Skin-Cancer-Detection
+
+---
+## 📸 System Interface
 
 <img width="1833" height="868" alt="image" src="https://github.com/user-attachments/assets/be481cbd-e9be-44ec-9fca-fa8fbefdd012" />
 
-# 🩺 Hybrid Skin Cancer Diagnostic System (XAI-Enabled)
+
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-green.svg)](https://fastapi.tiangolo.com/)
 [![Docker](https://img.shields.io/badge/Container-Docker-blue.svg)](https://www.docker.com/)
-
-An end-to-end clinical decision support system for skin cancer classification. This project implements a **Hybrid AI Architecture** combining the spatial feature extraction of **ResNet50** with the tabular classification power of **XGBoost**, backed by **Explainable AI (XAI)** for clinical transparency.
 
 ---
 
