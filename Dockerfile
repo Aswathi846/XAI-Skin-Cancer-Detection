@@ -1,9 +1,9 @@
 # Use an official Python runtime as a parent image
 FROM python:3.11-slim
 
-# Install system dependencies for OpenCV and C++
+# Install system dependencies for OpenCV and C++ (Updated for Debian Trixie)
 RUN apt-get update && apt-get install -y \
-    libgl1-mesa-glx \
+    libgl1 \
     libglib2.0-0 \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
@@ -25,4 +25,4 @@ EXPOSE 7860
 
 # Create an inline shell script to spin up the API in the background (&) 
 # and keep Streamlit running in the foreground on HF's assigned port (7860)
-CMD ["sh", "-c", "uvicorn api.main:app --host 127.0.0.1 --port 8000 & streamlit run app_gui.py --server.port 7860 --server.address 0.0.0.0"]
+CMD ["sh", "-c", "uvicorn api.main:app --host 127.0.0.1 --port 8000 & streamlit run app_gui.py --server.port=7860 --server.address=0.0.0.0"]
