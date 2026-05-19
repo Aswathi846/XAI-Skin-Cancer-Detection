@@ -38,7 +38,8 @@ if uploaded_file is not None:
     col1, col2 = st.columns(2)
     
     with col1:
-        st.image(uploaded_file, caption="Uploaded Image", use_container_width=True)
+        # UPDATED: Replaced use_container_width with width="stretch"
+        st.image(uploaded_file, caption="Uploaded Image", width="stretch")
     
     if st.button("Run Diagnostic"):
         with st.spinner('Analyzing...'):
@@ -63,7 +64,8 @@ if uploaded_file is not None:
                         
                         if img_response.status_code == 200:
                             report_image = Image.open(io.BytesIO(img_response.content))
-                            st.image(report_image, caption="AI Interpretability Report", use_column_width=True)
+                            # UPDATED: Replaced use_column_width with width="stretch"
+                            st.image(report_image, caption="AI Interpretability Report", width="stretch")
                         else:
                             st.error("Failed to load the generated interpretability map.")
                 else:
