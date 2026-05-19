@@ -20,8 +20,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the rest of the application code
 COPY . .
 
-# Expose the port FastAPI runs on
-EXPOSE 8000
+# Hugging Face Spaces strictly requires port 7860
+EXPOSE 7860
 
-# Command to run the API
-CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Create an inline shell script to spin up the API in the background (&) 
+# and keep Streamlit running in the foreground on HF's assigned port (7860)
+CMD ["sh", "-c", "uvicorn api.main:app --host 127.0.0.1 --port 8000 & streamlit run app_gui.py --server.port 7860 --server.address 0.0.0.0"]
