@@ -1,3 +1,13 @@
+---
+title: XAI Skin Cancer Detection
+emoji: 🩺
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 <img width="1833" height="868" alt="image" src="https://github.com/user-attachments/assets/be481cbd-e9be-44ec-9fca-fa8fbefdd012" />
 
 # 🩺 Hybrid Skin Cancer Diagnostic System (XAI-Enabled)
